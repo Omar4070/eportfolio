@@ -164,7 +164,7 @@ Check it at phone size too: in Chrome press **F12**, then **Ctrl + Shift + M**, 
 | Accomplishments → Extracurricular Activities | ✅ | 7 entries, including the IEEE board (website and election photos), the chapter board app (4 screenshots, link to the live app) and the 4 IEEE society certificates. Every entry has a picture and a reflection. Piano & guitar uses a free (CC0) stock photo. Reread the drafted reflections for Radio Libertad, Interact, martial arts and piano & guitar |
 | Accomplishments → Professional Certificates | ✅ | 5 certificates |
 | Accomplishments → Rewards | ✅ | 3 entries, all with a picture: elected to the IEEE board, ESILV exchange (campus photo), baccalaureate with honours (scanned diploma, ID details hidden) |
-| Accomplishments → Competitions | ✅ | 3 entries: TSYP14 NEXUS challenge (architecture diagrams), CR4CKOUT 3.0 CTF and IEEEXtreme 20.0 (photos). Check the CR4CKOUT date (set to November 2026), and add rankings and whether the NEXUS team reached the final |
+| Accomplishments → Competitions | ✅ | 3 entries: TSYP14 NEXUS challenge (logo and team photo), CR4CKOUT 3.0 CTF and IEEEXtreme 20.0 (photos). Check the CR4CKOUT date (set to November 2026), and add rankings and whether the NEXUS team reached the final |
 | Testimonials → Professors | ✅ | 1 testimonial, from Mrs Chiraz Hamza (high-school English teacher, 2023 letter). Add one from a MedTech professor |
 | Testimonials → Employers | ⚠️ | Empty |
 | Academic Journey → Internships | ✅ | 3 internships, all with a picture. BIAT shows its scanned attestation, and the Cloudd attestation is the second picture on that card (ID numbers hidden) |
