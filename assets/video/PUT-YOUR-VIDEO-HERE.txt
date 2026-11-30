@@ -1,0 +1,6 @@
+Option A (recommended): upload your video resume to YouTube as "Unlisted"
+and paste its link in content.js -> videoResume.youtube
+
+Option B: put an .mp4 file here (keep it under 50 MB, e.g. 720p),
+name it video-resume.mp4 and write "assets/video/video-resume.mp4"
+in content.js -> videoResume.file
