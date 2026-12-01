@@ -63,7 +63,7 @@ eportfolio/
 
 **Good to know**
 - **Dates** are written `"2026-11-12"` (a day), `"2026-11"` (a month) or `"2026"` (a year). For a period, add `endDate: "2026-08-29"`, or `endDate: "present"` for something that is still going on. The site writes the date out nicely ("12 November 2026") and **puts the newest entry first** automatically.
-- **Optional extras on a card:** `tags: ["Python", "AWS"]` adds small skill labels, `link: { label: "Verify on Coursera", url: "https://…" }` adds a link, and `role: "Organizing team"` shows your role as a green flag on the card and on the home page highlights. Use `role` for every IEEE chapter event you help organize.
+- **Optional extras on a card:** `tags: ["Python", "AWS"]` adds small skill labels, `link: { label: "Verify on Coursera", url: "https://…" }` adds a link, and `role: "Attended"` shows a green flag on the card and on the home page highlights. Every event in the portfolio is marked `"Attended"`, or `"Attended · organizing team"` for the IEEE chapter events you helped organize. Do the same for each new event; competitions use `"Participant"`.
 - **More than one picture on a card:** add `gallery: [{ image: "assets/images/x.jpg", alt: "What the photo shows" }]`. The card shows a small "2" badge, and the extra pictures open in the image viewer with arrows.
 - **How a picture fits its frame:** the site shows tall documents, posters and very wide screenshots whole, and crops ordinary photos to fill the card. To choose yourself, add `fit: "contain"` (always show the whole picture) or `fit: "cover"` (always fill the frame).
 - **Projects** need a `category`, one of: `"Course"`, `"EOF"`, `"SDBB"`, `"Business Game"`, `"Consultancy"`.
@@ -100,7 +100,7 @@ eportfolio/
 7. **Hide personal numbers** (national ID, passport, member numbers) before you publish a document. The BIAT and Cloudd attestations and the baccalaureate diploma already have their ID details covered.
 
 **Profile photo:** replace `assets/images/profile.jpg`, keeping the same name.
-**CV:** replace `assets/cv/cv-omar-ben-tkhayat-en.pdf` (and `-fr.pdf`), keeping the same names. If page 1 changes a lot, also update `cv-preview.jpg` (a screenshot of page 1). Phones show that picture, because they can't display a PDF inside a page.
+**CV:** replace `assets/cv/cv-omar-ben-tkhayat.pdf` (English only), keeping the same name. If page 1 changes, also update `cv-omar-ben-tkhayat-preview.jpg` (a picture of page 1). Phones show that picture, because they can't display a PDF inside a page. Then change `cv.updated` in `content.js`.
 **Video resume:** upload it to YouTube as **Unlisted** and paste the link in `content.js` → `videoResume.youtube`. Alternatively, put an `.mp4` under 50 MB in `assets/video/` and write its path in `videoResume.file`.
 
 ---
@@ -145,7 +145,7 @@ Check it at phone size too: in Chrome press **F12**, then **Ctrl + Shift + M**, 
 
 ---
 
-## Status checklist (30 November 2026)
+## Status checklist (1 December 2026)
 
 ✅ = filled · ⚠️ = placeholder or incomplete
 
@@ -154,7 +154,7 @@ Check it at phone size too: in Chrome press **F12**, then **Ctrl + Shift + M**, 
 | About → Biography | ✅ | Draft written from your CV and reports. Reread it and change anything that doesn't sound like you |
 | About → LinkedIn | ✅ | |
 | About → Email | ✅ | |
-| CV → CV | ✅ | English PDF embedded + English & French downloads |
+| CV → CV | ✅ | English CV (updated December 2026) shown on the page, with a download button |
 | CV → Video Resume | ⚠️ | No video yet |
 | Career → Job Fair (min 1) | ⚠️ | 0 of 1 |
 | Career → Conferences & Seminars (min 6) | ⚠️ | 3 of 6 |
